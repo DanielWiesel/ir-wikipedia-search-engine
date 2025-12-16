@@ -1,0 +1,32 @@
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.env/
+
+# Large generated artifacts (indexes, data)
+*.pkl
+*.bin
+*.npy
+*.npz
+*.parquet
+*.csv
+
+# Local data folders
+data/
+indexes/
+index/
+output/
+
+# Credentials
+*.json
+*.key
